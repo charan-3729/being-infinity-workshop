@@ -22,7 +22,10 @@ h1{
     margin-bottom: 10px;
     border-radius: 30px;
     cursor:pointer;
+    opacity: 79%;
+
 }
 .card button:hover{
-    background-color: burlywood;
+    background-color: rgb(100, 214, 182);
+    opacity: 100%;
 }
